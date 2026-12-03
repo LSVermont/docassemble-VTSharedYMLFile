@@ -1,5 +1,5 @@
 
-/* This is to fix the rounded corners on radio button and checkbox options */
+/* This is to fix the rounded corners on radio button and checkbox options. Added on 12.3.2026 */
 .dalabelauty {
     --bs-btn-border-radius: 3px;
 }
@@ -130,31 +130,31 @@ input.labelauty+label,
 #####side navigation -progress words- grey color and square background
 
 .nav-pills {
-    --bs-nav-pills-link-active-color: #797575;
-    --bs-nav-pills-link-active-bg: #797575;
-    --bs-nav-link-color: #797575;
-    --bs-nav-link-hover-color: #797575;
-    --bs-nav-link-disabled-color: #797575;
+    --bs-nav-pills-link-active-color: #6D757D;
+    --bs-nav-pills-link-active-bg: #6D757D;
+    --bs-nav-link-color: #6D757D;
+    --bs-nav-link-hover-color: #6D757D;
+    --bs-nav-link-disabled-color: #6D757D;
 }
 .nav-pills .nav-link {
-    border-radius: 3px;
+    border-radius: 2px;
 }
 .nav .flex-column .nav-pills .danav .danav-vertical .danavlinks .nav-link {
-    color: #797575;
+    color: #6D757D;
 }
 .nav-link .danavlink {
-    color: #797575;
-    --bs-nav-link-color: #797575;
+    color: #6D757D;
+    --bs-nav-link-color: #6D757D;
 }
 .nav-link .danavlink .nav-link:focus, .nav-link:hover, .nav-link:visited {
-    color: #797575;   
+    color: #6D757D;   
 }
 .nav-link .danavlink .nav-link:focus, .nav-link:hover, .nav-link:visited {
-    color: #797575;   
+    color: #6D757D;   
 }
 
 .nav-pills .nav-link.active, .nav-pills .show>.nav-link {
-    background-color: #797575;
+    background-color: #6D757D;
 }
 .nav-pills .nav-link {
     color: #797575;
