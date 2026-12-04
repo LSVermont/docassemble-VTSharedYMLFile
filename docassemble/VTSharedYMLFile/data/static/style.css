@@ -130,31 +130,31 @@ input.labelauty+label,
 #####side navigation -progress words- grey color and square background
 
 .nav-pills {
-    --bs-nav-pills-link-active-color: #6D757D;
-    --bs-nav-pills-link-active-bg: #6D757D;
-    --bs-nav-link-color: #6D757D;
-    --bs-nav-link-hover-color: #6D757D;
-    --bs-nav-link-disabled-color: #6D757D;
+    --bs-nav-pills-link-active-color: #70747B;
+    --bs-nav-pills-link-active-bg: #70747B;
+    --bs-nav-link-color: #70747B;
+    --bs-nav-link-hover-color: #70747B;
+    --bs-nav-link-disabled-color: #70747B;
 }
 .nav-pills .nav-link {
     border-radius: 2px;
 }
 .nav .flex-column .nav-pills .danav .danav-vertical .danavlinks .nav-link {
-    color: #6D757D;
+    color: #70747B;
 }
 .nav-link .danavlink {
-    color: #6D757D;
-    --bs-nav-link-color: #6D757D;
+    color: #70747B;
+    --bs-nav-link-color: #70747B;
 }
 .nav-link .danavlink .nav-link:focus, .nav-link:hover, .nav-link:visited {
-    color: #6D757D;   
+    color: #70747B;   
 }
 .nav-link .danavlink .nav-link:focus, .nav-link:hover, .nav-link:visited {
-    color: #6D757D;   
+    color: #70747B;   
 }
 
 .nav-pills .nav-link.active, .nav-pills .show>.nav-link {
-    background-color: #6D757D;
+    background-color: #70747B;
 }
 .nav-pills .nav-link {
     color: #797575;
