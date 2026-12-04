@@ -4,6 +4,10 @@
     --bs-btn-border-radius: 3px;
 }
 
+body *{
+  --bs-btn-border-radius:3px;
+}
+
 /* This below is to make color contrast more accessible and increase font size in footer */
 .dafooter a {
     color: #0256D4;
