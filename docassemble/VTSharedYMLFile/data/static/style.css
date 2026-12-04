@@ -1,4 +1,9 @@
 
+/* This is to fix the rounded corners on radio button and checkbox options */
+.dalabelauty {
+    --bs-btn-border-radius: 3px;
+}
+
 /* This below is to make color contrast more accessible and increase font size in footer */
 .dafooter a {
     color: #0256D4;
@@ -132,7 +137,7 @@ input.labelauty+label,
     --bs-nav-link-disabled-color: #797575;
 }
 .nav-pills .nav-link {
-    border-radius: 0;
+    border-radius: 3px;
 }
 .nav .flex-column .nav-pills .danav .danav-vertical .danavlinks .nav-link {
     color: #797575;
